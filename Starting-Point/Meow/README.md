@@ -88,6 +88,8 @@ The scan identified an open TCP port:
 - **Port:** 23
 - **State:** Open
 - **Service:** Telnet
+
+  ![Nmap Scan](../../Screenshot%20From%202026-11-26%2022-41-46.png)
   
 
 Port 23 is the standard port used by Telnet. Since the service was accessible, the next step was to test whether the target allowed a login.
@@ -120,6 +122,9 @@ The root account has the highest level of privileges on a Linux system. Being ab
 
 I had successfully obtained root access to the target machine.
 
+
+![Telnet Login](../../Screenshot%20From%202026-11-26%2022-44-32.png)
+
 ## 5. Retrieving the Root Flag
 
 After logging in, the objective was to locate the flag in the root user's home directory.
@@ -143,6 +148,8 @@ cat flag.txt
 ```
 
 The flag was successfully retrieved, completing the machine.
+
+![HTB Completion](../../Screenshot%20From%202026-11-26%2022-57-17.png)
 
 *Note: The actual flag value is intentionally omitted from this public writeup.*
 
